@@ -35,7 +35,7 @@
   </a>
 </p>
 
-<p align="center">⭐ From <a href="https://github.com/ahmed3tman?tab=repositories">9+ shipped products</a> · 20,000+ combined users on the App Store & Google Play</p>
+<p align="center">⭐ From <a href="https://github.com/ahmed3tman?tab=repositories">9+ shipped products</a> · 20,000+ users across my proprietary apps on App Store & Google Play</p>
 
 ---
 
