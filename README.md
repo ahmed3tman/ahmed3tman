@@ -78,7 +78,7 @@ A premium art gallery hosting 5,000+ artworks with in-app purchases, subscriptio
 
 ---
 
-### 🧸 Smart Nursery (هدى نزاكية) — Nursery & Kindergarten Management Platform
+### 🧸 Smart Nursery - Kindergarten Management Platform
 > `Flutter` · `React` · `Supabase (Multi-instance)` · `Firebase`
 
 A SaaS platform for nurseries with a parent-facing mobile app and a React admin dashboard across 4 user roles. Built a multi-instance Supabase architecture (a dedicated, secure project per nursery) so parents get real-time visibility into their child's development and daily activity. Led the Flutter app team while independently owning the dashboards and system architecture.
