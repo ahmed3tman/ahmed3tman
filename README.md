@@ -47,7 +47,7 @@ I'm **Ahmed Etman** — a **Biomedical Engineer** and **Flutter Developer** who 
 - 🏅 NTI Flutter Developer Program Graduate — National Telecommunication Institute *(99% score)*
 - 🥇 **Winner** — Digitopia 2025 National Competition (MediGuard AI), Egypt Ministry of Communications (MCIT)
 - 📜 **Patent Filed** — MediGuard AI · *No: EG/P/2025/1073*
-- 💼 Freelance Flutter Developer since **January 2024** · Previously @ **Crevel Company**
+- 💼 Freelance Flutter Developer since **January 2024**
 - 🎙️ **Content Creator** — reflective, faith-driven notes on tech & indie making
 - 🌐 Arabic (Native) · English (Professional)
 
