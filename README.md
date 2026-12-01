@@ -126,7 +126,7 @@ An Islamic habit tracker scaled to 20,000+ users: prayer tracking, Quran/Adhkar 
 ### 🧸 [Smart Nursery](https://hadanazakia-landing-page.vercel.app) — Nursery Management SaaS
 > `Flutter` · `React` · `Supabase (Multi-instance)` · `Firebase`
 
-A SaaS platform for nurseries with a parent-facing mobile app and a React admin dashboard across 4 user roles. Built a secure multi-instance architecture (a dedicated project per nursery) so parents get real-time visibility into their child's development and daily activity.
+Lead Developer of a SaaS platform for nurseries: a parent-facing mobile app plus a React admin dashboard across 4 user roles (manager, teacher, accountant, parent). I led the Flutter app team and independently owned the dashboards and system architecture — a secure multi-instance setup (a dedicated Supabase project per nursery) where nursery staff run attendance, evaluations, payments and reports from the dashboard, and parents follow their child's day in real time from the app.
 
 [![Website](https://img.shields.io/badge/Website-Visit-f37b19?style=flat-square&logo=firefox-browser&logoColor=white)](https://hadanazakia-landing-page.vercel.app)
 [![App Store](https://img.shields.io/badge/App%20Store-Download-0D96F6?style=flat-square&logo=apple&logoColor=white)](https://apps.apple.com/eg/app/%D8%A7%D9%84%D8%AD%D8%B6%D8%A7%D9%86%D8%A9-%D8%A7%D9%84%D8%B0%D9%83%D9%8A%D8%A9/id6769857559)
