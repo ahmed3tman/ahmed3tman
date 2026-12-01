@@ -65,6 +65,7 @@ AI-powered cardiac monitoring app paired with custom IoT hardware for live vital
 
 [![Website](https://img.shields.io/badge/Website-Visit-f37b19?style=flat-square&logo=firefox-browser&logoColor=white)](https://ahmed3tman.github.io/mediguardai_website/)
 [![TestFlight](https://img.shields.io/badge/TestFlight-Join%20Beta-0D96F6?style=flat-square&logo=apple&logoColor=white)](https://testflight.apple.com/join/UtDD3DmC)
+[![Case Study](https://img.shields.io/badge/Case%20Study-Read-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ahmed3tman/mediguard-ai-case-study)
 
 ---
 
@@ -76,15 +77,17 @@ A premium art marketplace and community hosting 5,000+ artworks, with in-app pur
 [![Website](https://img.shields.io/badge/Website-Visit-f37b19?style=flat-square&logo=firefox-browser&logoColor=white)](https://nouvgallery.com/index.html)
 [![App Store](https://img.shields.io/badge/App%20Store-Download-0D96F6?style=flat-square&logo=apple&logoColor=white)](https://apps.apple.com/eg/app/nouv-gallery-of-masterpieces/id6760584777)
 [![Google Play](https://img.shields.io/badge/Google%20Play-Download-34A853?style=flat-square&logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=com.gallery.nouv)
+[![Case Study](https://img.shields.io/badge/Case%20Study-Read-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ahmed3tman/nouv-case-study)
 
 ---
 
 ### 👗 [Vest AI](https://vestaiapp.vercel.app/) — AI Closet Organizer & Outfit Planner
-> `React Native` · `AI`
+> `React Native` · `Expo` · `Gemini AI` · `WeatherKit` · `Cloudflare Workers` · `RevenueCat`
 
 Smart closet organizer and outfit planner with weather-based style recommendations and automated wardrobe styling.
 
 [![Website](https://img.shields.io/badge/Website-Visit-f37b19?style=flat-square&logo=firefox-browser&logoColor=white)](https://vestaiapp.vercel.app/)
+[![Case Study](https://img.shields.io/badge/Case%20Study-Read-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ahmed3tman/vest-ai-case-study)
 
 ---
 
@@ -94,6 +97,7 @@ Smart closet organizer and outfit planner with weather-based style recommendatio
 Medication management and adherence tracking with a liquid-glass UI, Live Activities, interactive reminders, and treatment scheduling.
 
 [![Website](https://img.shields.io/badge/Website-Visit-f37b19?style=flat-square&logo=firefox-browser&logoColor=white)](https://curamedapp.vercel.app/)
+[![Case Study](https://img.shields.io/badge/Case%20Study-Read-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ahmed3tman/cura-case-study)
 
 ---
 
@@ -103,6 +107,7 @@ Medication management and adherence tracking with a liquid-glass UI, Live Activi
 Minimalist habit tracker and daily routine planner built for calm consistency and mindful progress.
 
 [![Website](https://img.shields.io/badge/Website-Visit-f37b19?style=flat-square&logo=firefox-browser&logoColor=white)](https://thrive2026.vercel.app/)
+[![Case Study](https://img.shields.io/badge/Case%20Study-Read-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ahmed3tman/thrive-case-study)
 
 ---
 
@@ -114,6 +119,7 @@ An Islamic habit tracker scaled to 20,000+ users: prayer tracking, Quran/Adhkar 
 [![Website](https://img.shields.io/badge/Website-Visit-f37b19?style=flat-square&logo=firefox-browser&logoColor=white)](https://n3m-al3bd-website.vercel.app/)
 [![App Store](https://img.shields.io/badge/App%20Store-Download-0D96F6?style=flat-square&logo=apple&logoColor=white)](https://apps.apple.com/eg/app/%D9%86%D8%B9%D9%85-%D8%A7%D9%84%D8%B9%D8%A8%D8%AF/id6760565414)
 [![Google Play](https://img.shields.io/badge/Google%20Play-Download-34A853?style=flat-square&logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=com.ahmed3tman.n3m_al3bd)
+[![Case Study](https://img.shields.io/badge/Case%20Study-Read-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ahmed3tman/n3m-al-3bd-case-study)
 
 ---
 
@@ -125,6 +131,7 @@ A SaaS platform for nurseries with a parent-facing mobile app and a React admin 
 [![Website](https://img.shields.io/badge/Website-Visit-f37b19?style=flat-square&logo=firefox-browser&logoColor=white)](https://hadanazakia-landing-page.vercel.app)
 [![App Store](https://img.shields.io/badge/App%20Store-Download-0D96F6?style=flat-square&logo=apple&logoColor=white)](https://apps.apple.com/eg/app/%D8%A7%D9%84%D8%AD%D8%B6%D8%A7%D9%86%D8%A9-%D8%A7%D9%84%D8%B0%D9%83%D9%8A%D8%A9/id6769857559)
 [![Google Play](https://img.shields.io/badge/Google%20Play-Download-34A853?style=flat-square&logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=com.hadanazakia.app)
+[![Case Study](https://img.shields.io/badge/Case%20Study-Read-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ahmed3tman/smart-nursery-case-study)
 
 ---
 
@@ -135,6 +142,7 @@ Connects local residents with city services and real-time news through a high-pe
 
 [![App Store](https://img.shields.io/badge/App%20Store-Download-0D96F6?style=flat-square&logo=apple&logoColor=white)](https://apps.apple.com/eg/app/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%8A%D8%AA%D8%A7%D9%8A-%D8%A7%D9%84%D8%A8%D8%A7%D8%B1%D9%88%D8%AF/id6760946168)
 [![Google Play](https://img.shields.io/badge/Google%20Play-Download-34A853?style=flat-square&logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=com.etay.userapp)
+[![Case Study](https://img.shields.io/badge/Case%20Study-Read-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ahmed3tman/itay-al-baroud-case-study)
 
 ---
 
@@ -149,6 +157,7 @@ Lead Mobile Developer for a live Saudi healthcare company, solely responsible fo
 
 [![Patient App](https://img.shields.io/badge/Patient%20App-Google%20Play-34A853?style=flat-square&logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=com.mobader.app)
 [![Staff App](https://img.shields.io/badge/Staff%20App-Google%20Play-0071E3?style=flat-square&logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=com.mobader.staffapp)
+[![Case Study](https://img.shields.io/badge/Case%20Study-Read-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ahmed3tman/mobader-case-study)
 
 ### 📋 Ala Kofouf Al Raha — Workforce Recruitment in KSA
 > `Flutter` · `Cubit` · `Cloud Storage`
@@ -157,17 +166,22 @@ A digital platform I built from scratch that takes workforce recruitment in Saud
 
 [![App Store](https://img.shields.io/badge/App%20Store-Download-0D96F6?style=flat-square&logo=apple&logoColor=white)](https://apps.apple.com/eg/app/%D8%B9%D9%84%D9%89-%D9%83%D9%81%D9%88%D9%81-%D8%A7%D9%84%D8%B1%D8%A7%D8%AD%D8%A9/id6759008969)
 [![Google Play](https://img.shields.io/badge/Google%20Play-Download-34A853?style=flat-square&logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=com.mawared.basharia)
+[![Case Study](https://img.shields.io/badge/Case%20Study-Read-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ahmed3tman/ala-kofouf-al-raha-case-study)
 
-### 🎁 Forsatak — Fair Cash-Prize Draws
+### 🎁 [Forsatak](https://forsatakapp.com) — Fair Cash-Prize Draws
 > `Flutter` · `Google Ads (Rewarded)` · `Backend Draw Logic`
 
 Entertainment app for the Saudi market with daily, weekly, and monthly prize draws driven by a coin-collection system. Full-stack: responsive UI, digital coin wallet, secure random-draw backend, rewarded-ads monetization, and publishing on both stores.
 
+[![Website](https://img.shields.io/badge/Website-Visit-f37b19?style=flat-square&logo=firefox-browser&logoColor=white)](https://forsatakapp.com)
 [![App Store](https://img.shields.io/badge/App%20Store-Download-0D96F6?style=flat-square&logo=apple&logoColor=white)](https://apps.apple.com/eg/app/%D9%81%D8%B1%D8%B5%D8%AA%D9%83/id6760210755)
 [![Google Play](https://img.shields.io/badge/Google%20Play-Download-34A853?style=flat-square&logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=com.forsatak.app)
+[![Case Study](https://img.shields.io/badge/Case%20Study-Read-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ahmed3tman/forsatak-case-study)
 
 ### 🚚 [AFZA3](https://www.efza24.com/) — Logistics & Transport in Saudi Arabia
 Logistics platform connecting customers and transport providers: request, compare offers, track trips, confirm delivery (towing, furniture and building-material transport, water tankers). Built for a Saudi company. Lead developer of the full app — frontend and Supabase backend.
+
+[![Case Study](https://img.shields.io/badge/Case%20Study-Read-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ahmed3tman/afza3-case-study)
 
 ---
 
