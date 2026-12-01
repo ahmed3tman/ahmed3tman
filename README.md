@@ -80,7 +80,7 @@ A premium art marketplace and community hosting 5,000+ artworks, with in-app pur
 ---
 
 ### 👗 [Vest AI](https://vestaiapp.vercel.app/) — AI Closet Organizer & Outfit Planner
-> `Flutter` · `AI`
+> `React Native` · `AI`
 
 Smart closet organizer and outfit planner with weather-based style recommendations and automated wardrobe styling.
 
@@ -89,7 +89,7 @@ Smart closet organizer and outfit planner with weather-based style recommendatio
 ---
 
 ### 💊 [Cura](https://curamedapp.vercel.app/) — Medication Management
-> `Flutter` · `Live Activities` · `Local Notifications`
+> `React Native` · `Live Activities` · `Local Notifications`
 
 Medication management and adherence tracking with a liquid-glass UI, Live Activities, interactive reminders, and treatment scheduling.
 
@@ -167,7 +167,7 @@ Entertainment app for the Saudi market with daily, weekly, and monthly prize dra
 [![Google Play](https://img.shields.io/badge/Google%20Play-Download-34A853?style=flat-square&logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=com.forsatak.app)
 
 ### 🚚 [AFZA3](https://www.efza24.com/) — Logistics & Transport in Saudi Arabia
-Logistics platform connecting customers and transport providers: request, compare offers, track trips, confirm delivery (towing, furniture and building-material transport, water tankers). Built for a Saudi company.
+Logistics platform connecting customers and transport providers: request, compare offers, track trips, confirm delivery (towing, furniture and building-material transport, water tankers). Built for a Saudi company. Lead developer of the full app — frontend and Supabase backend.
 
 ---
 
