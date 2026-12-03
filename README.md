@@ -48,7 +48,7 @@ I'm **Ahmed Etman**, a **Biomedical Engineer** and **Mobile App Developer** who 
 - 🥇 **Winner**, Digitopia 2025 National Competition (MediGuard AI), Egypt Ministry of Communications (MCIT)
 - 📜 **Patent Filed**, MediGuard AI · *No: EG/P/2025/1073*
 - 🩺 Medical Equipment Specialist, Egyptian Ministry of Health
-- 💼 Freelance Mobile App Developer: 12+ production apps across healthcare, city services, art, and Islamic sectors
+- 💼 Full-time Mobile App Developer (remote/relocation): 12+ production apps across healthcare, city services, art, and Islamic sectors
 - 🎙️ **Content Creator**: 400K+ views · 60+ videos on tech, indie making, and building products
 - 🌐 Arabic (Native) · English (Professional)
 
@@ -203,17 +203,6 @@ Logistics platform connecting customers and transport providers: request, compar
 **Native & Integrations:** Home Widgets · Local Notifications · Google Maps · Payment Gateways · AI & IoT Integration
 **Tools:** Git & Version Control · Postman · Figma · Adobe Creative Cloud
 **Full Lifecycle:** Architecture Design → UI/UX → Backend Integration → Testing → CI/CD → App Store & Google Play Deployment
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ahmed3tman&show_icons=true&bg_color=0d1117&title_color=f37b19&text_color=ffffff&icon_color=f37b19&border_color=f37b1940&hide_border=true" />
-</p>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmed3tman&layout=compact&bg_color=0d1117&title_color=f37b19&text_color=ffffff&border_color=f37b1940&hide_border=true" />
-</p>
 
 ---
 
