@@ -5,7 +5,7 @@
 
 <!-- Name & Title -->
 <h1 align="center">Hi, I'm Ahmed Etman 👋</h1>
-<h3 align="center">Full-Stack Mobile Engineer · Biomedical Engineer · Indie Maker · Artist</h3>
+<h3 align="center">Full-Stack Mobile Engineer · Biomedical Engineer · Artist</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Poppins&size=18&pause=1000&color=F37B19&center=true&vCenter=true&width=560&lines=Shipping+scalable+mobile+apps+end-to-end;Architecture+%E2%86%92+UI+%E2%86%92+Deployment;Healthcare+%2B+Mobile+%2B+AI" alt="Typing SVG" />
@@ -15,7 +15,7 @@
 
 <!-- Badges / Links -->
 <p align="center">
-  <a href="https://ahmed3tman.github.io" target="_blank">
+  <a href="https://3tman.vercel.app" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-Visit%20Now-f37b19?style=for-the-badge&logo=firefox-browser&logoColor=white" />
   </a>
   <a href="mailto:ahmed3tman20@icloud.com" target="_blank">
@@ -219,7 +219,7 @@ Open to collaborations, freelance work, or a good conversation about tech and in
 
 📧 [ahmed3tman20@icloud.com](mailto:ahmed3tman20@icloud.com)  
 💼 [LinkedIn](https://www.linkedin.com/in/ahmed3tman/)  
-🌐 [Portfolio](https://ahmed3tman.github.io)  
+🌐 [Portfolio](https://3tman.vercel.app)  
 🎥 [YouTube](https://www.youtube.com/@i3tman)  
 ✖️ [X / Twitter](https://x.com/3tmvn)
 
