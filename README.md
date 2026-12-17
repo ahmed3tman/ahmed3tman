@@ -5,7 +5,7 @@
 
 <!-- Name & Title -->
 <h1 align="center">Hi, I'm Ahmed Etman 👋</h1>
-<h3 align="center">Artist · Biomedical Engineer · Mobile App Developer · Indie Maker</h3>
+<h3 align="center">Full-Stack Mobile Engineer · Biomedical Engineer · Indie Maker · Artist</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Poppins&size=18&pause=1000&color=F37B19&center=true&vCenter=true&width=560&lines=Shipping+scalable+mobile+apps+end-to-end;Architecture+%E2%86%92+UI+%E2%86%92+Deployment;Healthcare+%2B+Mobile+%2B+AI" alt="Typing SVG" />
@@ -35,22 +35,22 @@
   </a>
 </p>
 
-<p align="center">⭐ 12+ shipped products · 30,000+ users across my proprietary apps on App Store & Google Play</p>
+<p align="center">⭐ 12+ apps shipped incl. client work · 30,000+ users on my own products (App Store & Google Play)</p>
 
 ---
 
 ## 🧠 About Me
 
-I'm **Ahmed Etman**, a **Biomedical Engineer** and **Mobile App Developer** who designs and ships scalable, user-centered mobile apps end-to-end: architecture, UI, backend integration, and store deployment. I'm also an artist and content creator, blending technical skill with visual sensibility.
+I'm **Ahmed Etman**, a **Full-Stack Mobile Engineer** with a biomedical engineering background, who designs and ships scalable, user-centered mobile apps end-to-end: architecture, UI, backend integration, and store deployment. I'm also an artist and content creator, blending technical skill with visual sensibility.
 
-- 🎓 B.Sc. Medical Devices Engineering, Menoufia University *(2022 – 2026)*
+- 🎓 B.Sc. Medical Devices Engineering, Menoufia University *(2023 – 2026)*
 - 🏅 NTI Mobile App Developer Program (Digital Egypt Youth Program), National Telecommunication Institute, graduated with **99%**
 - 🥇 **Winner**, Digitopia 2025 National Competition (MediGuard AI), Egypt Ministry of Communications (MCIT)
 - 📜 **Patent Filed**, MediGuard AI · *No: EG/P/2025/1073*
 - 🩺 Medical Equipment Specialist, Egyptian Ministry of Health
 - 💼 Full-time Mobile App Developer (remote/relocation): 12+ production apps across healthcare, city services, art, and Islamic sectors
 - 🎙️ **Content Creator**: 400K+ views · 60+ videos on tech, indie making, and building products
-- 🌐 Arabic (Native) · English (Professional)
+- 🌐 Arabic (Native) · English (B1)
 
 ---
 
